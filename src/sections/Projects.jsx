@@ -86,6 +86,20 @@ function ProjectGroup({ label, projects }) {
 function Projects() {
     const projects = [
         {
+            title: "Matonya Fashion",
+            description: "An online fashion storefront for Matonya Fashion.",
+            tech: ["React", "Vite", "Tailwind CSS", "React Query", "Supabase"],
+            image: matonyaFashionPreview,
+            url: "https://matonya-fashion-demo.vercel.app/",
+        },
+        {
+            title: "Safari Ops",
+            description: "A web-based safari operations platform.",
+            tech: ["React", "Express", "PGlite", "Docker / Render"],
+            image: safariOpsPreview,
+            url: "https://safariops-demo-e3la.onrender.com/",
+        },
+        {
             title: "CargoSentinel",
             description:
                 "A logistics-focused business platform developed during an Africa's Talking hackathon, exploring how AI can help address logistical challenges.",
@@ -100,20 +114,6 @@ function Projects() {
             tech: ["JavaScript", "AI", "Africa's Talking"],
             image: carTrackerPreview,
             url: "https://car-tracker-sigma-coral.vercel.app/",
-        },
-        {
-            title: "Safari Ops",
-            description: "A web-based safari operations platform.",
-            tech: ["React", "Express", "PGlite", "Docker / Render"],
-            image: safariOpsPreview,
-            url: "https://safariops-demo-e3la.onrender.com/",
-        },
-        {
-            title: "Matonya Fashion",
-            description: "An online fashion storefront for Matonya Fashion.",
-            tech: ["React", "Vite", "Tailwind CSS", "React Query", "Supabase"],
-            image: matonyaFashionPreview,
-            url: "https://matonya-fashion-demo.vercel.app/",
         },
     ];
 
