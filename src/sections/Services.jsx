@@ -7,7 +7,8 @@ import {
   FaPlug,
   FaLanguage,
   FaServer,
-  FaShieldHalved
+  FaShieldHalved,
+  FaMagnifyingGlassChart
 } from "react-icons/fa6";
 
 function Services() {
@@ -65,7 +66,13 @@ function Services() {
             description:
                 "Ongoing care after launch: updates, improvements, and support so your product stays fast and secure.",
             icon: <FaShieldHalved aria-hidden="true" />
-        }
+        },
+        {
+            name: "SEO & Search Visibility",
+            description:
+                "Search engine optimization that improves your site's structure, performance, and discoverability in search results.",
+            icon: <FaMagnifyingGlassChart aria-hidden="true" />
+        },
     ];
 
     return (
