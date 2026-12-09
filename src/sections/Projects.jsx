@@ -2,6 +2,7 @@ import cargoSentinelPreview from "../assets/Projects/cargo-sentinel-preview.webp
 import carTrackerPreview from "../assets/Projects/car-tracker-preview.webp";
 import safariOpsPreview from "../assets/Projects/safariops-preview.webp";
 import matonyaFashionPreview from "../assets/Projects/matonya-fashion-preview.webp";
+import meridianMotorsPreview from "../assets/Projects/meridian-motors-preview.webp";
 
 function getDomain(url) {
     try {
@@ -85,6 +86,13 @@ function ProjectGroup({ label, projects }) {
 
 function Projects() {
     const projects = [
+        {
+            title: "Meridian Motors",
+            description: "A modern car dealership experience for exploring vehicles and dealership offerings.",
+            tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "lucide-react", "Sonner"],
+            image: meridianMotorsPreview,
+            url: "https://car-dealeship-demo-qda4hibld-godlucmbise-5140s-projects.vercel.app/",
+        },
         {
             title: "Matonya Fashion",
             description: "An online fashion storefront for Matonya Fashion.",
